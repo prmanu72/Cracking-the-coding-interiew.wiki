@@ -1,3 +1,4 @@
+## Arrays and Strings
 ### Hash table
 1. Simple implementation: array of linked lists and a hash code function
 2. We can also implement the hash table with a balanced binary search tree. This gives us an O( log N)
